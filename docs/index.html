@@ -808,7 +808,7 @@
       <p style="color: var(--color-text-secondary); font-size: 0.9rem; line-height: 1.7;">
         Fine-tunes Gemma 3 on 2,185 human-annotated images (43,758 ratings) using 4-bit QLoRA.
         Each training example pairs a food image with ground-truth ratings (1&ndash;5 scale)
-        and descriptive rationales for taste, smell, texture, and sound.
+        and short descriptors for taste, smell, texture, and sound.
         This stage teaches the model to ground sensory language in visual features.
       </p>
 
@@ -994,14 +994,14 @@
         <i class="fas fa-weight-hanging"></i>
       </div>
       <h3>Model Weights</h3>
-      <p>QLoRA adapters for both Stage-1 and Stage-2 checkpoints. Base model: Gemma 3 27B-IT.</p>
+      <p>QLoRA adapter for the final FoodSense-VL (Stage 2) checkpoint. Base model: Gemma 3 27B-IT.</p>
     </div>
     <div class="card">
       <div class="card-icon" style="background: rgba(245, 158, 11, 0.1); color: var(--color-warning);">
         <i class="fas fa-table"></i>
       </div>
       <h3>Benchmark Data</h3>
-      <p>All predictions (JSONL) and evaluation metrics (CSV/JSON) for 6 models across 4 senses.</p>
+      <p>All human ratings and descriptors, with the train, validation, and test split used in the paper.</p>
     </div>
   </div>
 </section>
